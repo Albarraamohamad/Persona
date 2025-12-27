@@ -6,7 +6,7 @@ import '../App.css'
 
 import FynsecHero from '../components/Hero'
 import CampaignShowcase from '../components/Highlights'
-import Fynsec from '../components/FYNSEC'
+import Fynsec from '../components/Fynsec'
 import PreviousCampaign from '../components/Slide'
 
 gsap.registerPlugin(ScrollTrigger)
