@@ -8,6 +8,12 @@ import FynsecHero from '../components/Hero'
 import CampaignShowcase from '../components/Highlights'
 import Fynsec from '../components/Fynsec'
 import PreviousCampaign from '../components/Slide'
+import EditorialSection from '../components/Footer'
+import Contact from '../components/Contact'
+import MatsudaSection from '../components/Wow'
+import AuraleeSection from '../components/Aura'
+import Here from '../components/Here'
+import IntroReveal from '../components/IntroReveal'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -52,10 +58,16 @@ const Home = () => {
 
   return (
     <main className='bg-white overflow-hidden'>
+      <IntroReveal/>
         <FynsecHero />
         <CampaignShowcase />
         <Fynsec />
         <PreviousCampaign />
+        <MatsudaSection/>
+        <AuraleeSection/>
+        <Here/>
+        <Contact/>
+        <EditorialSection/>
     </main>
   )
 }

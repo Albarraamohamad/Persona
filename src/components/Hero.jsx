@@ -115,7 +115,7 @@ const BlazeAgency = () => {
             <div className={`nav-tab px-6 sm:px-10 py-5 rounded-br-[2.5rem] flex items-center gap-12 relative pointer-events-auto transition-colors duration-700
               ${designMode === 'high' ? 'bg-black text-white' : 'bg-zinc-200 text-black'}`}
             >
-              <span className="font-black text-xl tracking-tighter">JUUN.J</span>
+              <span className="font-black text-xl tracking-tighter h1">VAST</span>
               <nav className="hidden lg:flex gap-8 text-[10px] uppercase tracking-[0.3em] font-bold text-zinc-500">
                 {navLinks.slice(0,3).map(link => (
                   <a key={link.name} href={link.href} className="hover:text-current transition-colors">{link.name}</a>
@@ -148,7 +148,7 @@ const BlazeAgency = () => {
 
           {/* --- HERO BODY --- */}
           <main className="flex-1 relative flex flex-col items-center justify-center px-6 text-center overflow-hidden">
-            <h1 className={`persona-text absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[23vw]  tracking-[-0.06em] leading-none select-none z-0 whitespace-nowrap transition-colors duration-1000
+            <h1 className={` h1 persona-text  absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[12vw]  tracking-[-0.06em] leading-none select-none z-0 whitespace-nowrap transition-colors duration-1000
               ${designMode === 'high' ? 'text-black' : 'text-white'}`}
             >
               PERSONA
